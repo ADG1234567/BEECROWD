@@ -1,0 +1,10 @@
+import math
+D = list(input().split())
+S = list(input().split())
+A = float(D[0])
+B = float(D[1])
+C = float(S[0])
+F = float(S[1])
+Distan = math.sqrt((((C-A)**2)+((F-B)**2)))
+Distancia = round(Distan,4)
+print("{}".format(Distancia))

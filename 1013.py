@@ -1,0 +1,6 @@
+D = list(input().split())
+A = int(D[0])
+B = int(D[1])
+C = int(D[2])
+MAIOR = max(A,B,C)
+print(f"{MAIOR} eh o maior")

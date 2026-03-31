@@ -1,0 +1,5 @@
+A = input()
+B = float(input())
+C = float(input())
+TOTAL = (B+(C*.15))
+print("TOTAL = R$ {:.2f}".format(TOTAL))
